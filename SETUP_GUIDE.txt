@@ -1,0 +1,123 @@
+================================================================================
+                    CSV 라벨링 툴 - 설치 및 실행 가이드
+================================================================================
+
+# ============================================
+# 요구 사항
+# ============================================
+- Python 3.8 이상
+- tkinter (Python 기본 포함, 별도 설치 불필요)
+- 추가 패키지 설치 필요 없음!
+
+
+# ============================================
+# Windows 설치 및 실행
+# ============================================
+
+1. Python 설치 확인:
+   python --version
+
+2. 실행:
+   cd C:\Users\moon\Desktop\labeling_tool
+   python labeling_app.py
+
+3. 매핑 추가 툴 실행 (선택):
+   python add_mapping.py
+
+
+# ============================================
+# macOS (맥북) 설치 및 실행
+# ============================================
+
+1. Python 설치 확인:
+   python3 --version
+
+   # Python이 없다면 Homebrew로 설치:
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   brew install python3
+
+   # 또는 공식 사이트에서 다운로드:
+   # https://www.python.org/downloads/
+
+2. tkinter 설치 (macOS에서 필요할 수 있음):
+   brew install python-tk
+
+3. 폴더로 이동 및 실행:
+   cd ~/Desktop/labeling_tool
+   python3 labeling_app.py
+
+4. 매핑 추가 툴 실행 (선택):
+   python3 add_mapping.py
+
+
+# ============================================
+# Linux 설치 및 실행
+# ============================================
+
+1. Python 및 tkinter 설치:
+   # Ubuntu/Debian
+   sudo apt update
+   sudo apt install python3 python3-tk
+
+   # Fedora
+   sudo dnf install python3 python3-tkinter
+
+2. 실행:
+   cd ~/Desktop/labeling_tool
+   python3 labeling_app.py
+
+
+# ============================================
+# 파일 구조
+# ============================================
+labeling_tool/
+├── labeling_app.py        # 메인 라벨링 앱
+├── add_mapping.py         # 키워드 매핑 추가 툴
+├── keyword_mapping.csv    # 한글→영어 키워드 매핑
+├── requirements.txt       # 의존성 (없음)
+├── SETUP_GUIDE.txt        # 이 파일
+└── *.csv                  # 라벨링할 CSV 파일들
+
+
+# ============================================
+# 사용법 요약
+# ============================================
+1. labeling_app.py 실행
+2. Ctrl+O 또는 파일 → 열기로 CSV 로드
+3. 각 탭에서 데이터 수정
+4. Ctrl+S 또는 파일 → 저장으로 저장
+5. Ctrl+Left/Right로 이전/다음 행 이동
+6. Up/Down 화살표로 탭 이동
+
+
+# ============================================
+# 단축키
+# ============================================
+Ctrl+O          파일 열기
+Ctrl+S          저장
+Ctrl+Left       이전 행
+Ctrl+Right      다음 행
+Up              이전 탭
+Down            다음 탭
+Ctrl+Z          실행 취소
+Ctrl+Shift+Z    다시 실행
+
+
+# ============================================
+# 문제 해결
+# ============================================
+
+Q: "No module named 'tkinter'" 오류
+A: macOS: brew install python-tk
+   Linux: sudo apt install python3-tk
+
+Q: 한글이 깨져 보임
+A: CSV 파일을 UTF-8로 저장하세요
+
+Q: 매핑이 적용 안 됨
+A: "🔄 매핑 새로고침" 버튼 클릭
+
+================================================================================
+
+
+

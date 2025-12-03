@@ -1,0 +1,11 @@
+# CSV Labeling Tool
+# Python 3.8+ 필요
+# tkinter는 Python 기본 포함 (별도 설치 불필요)
+
+# 이 프로젝트는 Python 표준 라이브러리만 사용합니다:
+# - tkinter (GUI)
+# - csv (CSV 파일 처리)
+# - pathlib (파일 경로)
+# - copy (데이터 복사)
+
+# 추가 패키지 설치 필요 없음!
