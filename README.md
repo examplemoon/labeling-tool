@@ -61,12 +61,3 @@ labeling_tool/
 ├── keyword_mapping.csv    # 한글→영어 매핑
 └── SETUP_GUIDE.txt        # 상세 가이드
 ```
-
-## 스크린샷
-
-*(앱 실행 후 스크린샷 추가)*
-
-## 라이선스
-
-MIT License
-
